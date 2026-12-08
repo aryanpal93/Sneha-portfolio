@@ -9,8 +9,8 @@ export default function Projects() {
     <>
       <PageHeader
         eyebrow="Portfolio"
-        title="Projects"
-        subtitle="Hands-on AI annotation, LLM evaluation and research work — each focused on accuracy and quality."
+        title="Education Projects"
+        subtitle="Teaching, learning content, student support and educational AI work."
       />
 
       <section className="section">

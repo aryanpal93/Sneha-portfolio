@@ -12,7 +12,7 @@ export default function Home() {
         <div className="container hero-grid">
           <div>
             <span className="hero-badge">
-              <span className="pulse" /> Available for AI data &amp; evaluation projects
+              <span className="pulse" /> Open to EdTech &amp; teaching opportunities
             </span>
             <h1>
               Hi, I&apos;m <span className="gradient-text">Sneha Singh</span>
@@ -32,7 +32,7 @@ export default function Home() {
                 <Icon name="pin" size={16} /> {profile.location}
               </span>
               <span>
-                <Icon name="spark" size={16} /> Open to remote AI projects
+                <Icon name="spark" size={16} /> Open to remote EdTech roles
               </span>
             </div>
           </div>
@@ -43,16 +43,16 @@ export default function Home() {
               <img src={profile.photo} alt={profile.name} className="hero-photo" />
             </div>
             <div className="floating-chip chip-1">
-              4+ yrs
-              <small>Experience</small>
+              🎓 Educator
+              <small>Careerfixx</small>
             </div>
             <div className="floating-chip chip-2">
-              Mercor · AfterQuery
-              <small>AI Platforms</small>
+              📚 Biology &amp; Science
+              <small>Subject Background</small>
             </div>
             <div className="floating-chip chip-3">
-              LLM Eval
-              <small>Specialty</small>
+              🤖 AI + EdTech
+              <small>Focus</small>
             </div>
           </div>
         </div>
@@ -77,10 +77,10 @@ export default function Home() {
         <div className="container">
           <Reveal>
             <span className="eyebrow">What I Do</span>
-            <h2 className="section-title">Turning raw data into reliable AI</h2>
+            <h2 className="section-title">Making learning simple and meaningful</h2>
             <p className="section-subtitle">
-              I help teams build and evaluate AI systems with carefully annotated,
-              high-quality data — combining analytical rigor with a sharp eye for detail.
+              I help learners understand better and help EdTech teams keep their content
+              accurate — combining teaching experience with AI evaluation skills.
             </p>
           </Reveal>
           <div className="grid-4" style={{ marginTop: 40 }}>
@@ -102,9 +102,9 @@ export default function Home() {
         <div className="container">
           <Reveal>
             <span className="eyebrow">Selected Work</span>
-            <h2 className="section-title">Featured projects</h2>
+            <h2 className="section-title">Education projects</h2>
             <p className="section-subtitle">
-              A snapshot of the AI annotation and evaluation work I&apos;ve delivered.
+              A snapshot of my teaching and learning-content work.
             </p>
           </Reveal>
           <div className="grid-2" style={{ marginTop: 40 }}>
@@ -139,10 +139,10 @@ export default function Home() {
       <section className="section" style={{ paddingTop: 0 }}>
         <div className="container">
           <Reveal className="cta">
-            <h2>Let&apos;s build better AI, together</h2>
+            <h2>Let&apos;s build better learning, together</h2>
             <p>
-              Looking for someone meticulous about data quality and AI evaluation?
-              I&apos;d love to hear about your project.
+              Looking for an educator who understands both students and AI?
+              I&apos;d love to hear from you.
             </p>
             <div className="cta-actions">
               <Link href="/contact" className="btn btn-primary">

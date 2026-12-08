@@ -10,7 +10,7 @@ export default function Skills() {
       <PageHeader
         eyebrow="Toolkit"
         title="Skills & Expertise"
-        subtitle="A broad, data-focused skill set spanning AI annotation, LLM evaluation, education and marketing."
+        subtitle="Teaching and EdTech skills first, backed by AI evaluation, data and marketing experience."
       />
 
       <section className="section">

@@ -18,7 +18,7 @@ export default function Navbar() {
           <span>
             <span className="brand-name">{profile.name}</span>
             <br />
-            <span className="brand-role">AI Data Annotator &amp; LLM Evaluator</span>
+            <span className="brand-role">Educator &amp; EdTech Professional</span>
           </span>
         </Link>
 

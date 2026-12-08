@@ -3,11 +3,10 @@
 import { useEffect, useState } from "react";
 
 const ROLES = [
-  "AI Data Annotator",
-  "LLM Evaluator",
-  "Generative AI Enthusiast",
-  "Data Quality Specialist",
+  "Educator",
   "EdTech Professional",
+  "Academic Counsellor",
+  "AI Content Evaluator",
 ];
 
 export default function TypingRole() {

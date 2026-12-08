@@ -4,22 +4,22 @@ import Footer from "@/components/Footer";
 import { profile } from "@/lib/data";
 
 export const metadata = {
-  title: "Sneha Singh — AI Data Annotator & LLM Evaluator",
+  title: "Sneha Singh — Educator & EdTech Professional",
   description:
-    "Portfolio of Sneha Singh: Data Annotator, LLM Evaluator and AI/ML & Generative AI enthusiast with 4+ years across AI data annotation, EdTech, and digital marketing.",
+    "Portfolio of Sneha Singh: educator and EdTech professional with experience in online teaching, learning materials, student mentoring and AI content evaluation.",
   keywords: [
     "Sneha Singh",
-    "AI Data Annotator",
-    "LLM Evaluator",
-    "Generative AI",
-    "Data Labeling",
+    "Educator",
+    "EdTech",
+    "Online Teaching",
+    "Academic Counselling",
     "Portfolio",
   ],
   authors: [{ name: profile.name }],
 };
 
 export const viewport = {
-  themeColor: "#080b14",
+  themeColor: "#f7f8ff",
   width: "device-width",
   initialScale: 1,
 };

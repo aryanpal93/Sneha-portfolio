@@ -15,7 +15,7 @@ export default function Education() {
       />
 
       <section className="section">
-        <div className="container" style={{ maxWidth: 900 }}>
+        <div className="container" style={{ maxWidth: 1200 }}>
           <div style={{ display: "grid", gap: 24 }}>
             {education.map((e, idx) => (
               <Reveal key={e.degree} delay={idx * 100} className="card">

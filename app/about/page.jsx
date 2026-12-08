@@ -12,7 +12,7 @@ export default function About() {
       <PageHeader
         eyebrow="Get to know me"
         title="About Me"
-        subtitle="A detail-obsessed AI professional bridging data quality, evaluation and education."
+        subtitle="An educator who brings classroom experience and AI evaluation skills together."
       />
 
       <section className="section">
@@ -63,22 +63,23 @@ export default function About() {
               <h3 style={{ marginBottom: 18 }}>Quick Facts</h3>
               <ul className="bullet-list">
                 <li>Based in {profile.location}</li>
+                <li>Home Tutor &amp; Doubt Expert at Tutvex</li>
+                <li>Educator at Careerfixx, 2023 – 2025</li>
                 <li>4+ years combined professional experience</li>
-                <li>Worked with AI platforms: Mercor &amp; AfterQuery</li>
-                <li>Specialises in annotation, LLM evaluation &amp; data QA</li>
+                <li>AI project work with Mercor &amp; AfterQuery</li>
                 <li>Pursuing a Master&apos;s in Biotechnology</li>
                 <li>Languages: {profile.languages.join(", ")}</li>
               </ul>
             </Reveal>
 
             <Reveal delay={120} className="panel">
-              <h3 style={{ marginBottom: 18 }}>How I Work</h3>
+              <h3 style={{ marginBottom: 18 }}>How I Teach</h3>
               <ul className="bullet-list">
-                <li>Follow complex guidelines precisely and consistently</li>
-                <li>Prioritise accuracy, clarity and quality in every task</li>
-                <li>Catch inconsistencies others miss through careful review</li>
-                <li>Communicate feedback clearly to improve AI outputs</li>
-                <li>Balance speed with dependable, high-quality results</li>
+                <li>Explain complex concepts in simple language</li>
+                <li>Keep sessions interactive and engaging</li>
+                <li>Support revision with clear notes and materials</li>
+                <li>Resolve doubts patiently and guide students</li>
+                <li>Check content carefully for accuracy and clarity</li>
               </ul>
             </Reveal>
           </div>

@@ -35,7 +35,7 @@ export default function Contact() {
 
   const info = [
     { icon: "pin", label: "Location", value: profile.location, href: null },
-    { icon: "spark", label: "Availability", value: "Open to remote AI projects", href: null },
+    { icon: "spark", label: "Availability", value: "Open to remote EdTech roles", href: null },
     { icon: "mail", label: "Best way to reach me", value: "Use the form →", href: null },
   ];
 
@@ -44,7 +44,7 @@ export default function Contact() {
       <PageHeader
         eyebrow="Say hello"
         title="Get In Touch"
-        subtitle="Have a project, role, or collaboration in mind? Send a message — I'll get back to you soon."
+        subtitle="Have a teaching role, EdTech project, or collaboration in mind? Send a message — I'll get back to you soon."
       />
 
       <section className="section">

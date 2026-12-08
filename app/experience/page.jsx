@@ -10,18 +10,18 @@ export default function Experience() {
       <PageHeader
         eyebrow="Career journey"
         title="Professional Experience"
-        subtitle="4+ years across AI data annotation, LLM evaluation, EdTech teaching, and digital marketing & sales."
+        subtitle="4+ years across EdTech teaching, AI data annotation, LLM evaluation, and digital marketing & sales."
       />
 
       <section className="section">
-        <div className="container" style={{ maxWidth: 860 }}>
+        <div className="container" style={{ maxWidth: 1200 }}>
           <div className="timeline">
             {experience.map((e, idx) => (
               <Reveal key={e.company} delay={idx * 80} className="tl-item">
                 <span className="tl-dot" />
                 <div className="tl-head">
                   <span className="tl-role">{e.role}</span>
-                  <span className="tl-period">{e.period}</span>
+                  {e.period && <span className="tl-period">{e.period}</span>}
                 </div>
                 <div className="tl-company">
                   {e.company} <span>· {e.meta}</span>
